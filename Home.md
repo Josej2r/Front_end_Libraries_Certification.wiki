@@ -11,7 +11,7 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 
 * [React](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/React)
 
-* [Redux]()
+* [Redux](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/Redux)
 
 * [React and Redux]()
 
