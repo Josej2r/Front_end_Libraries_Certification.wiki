@@ -15,4 +15,4 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 
 * [React and Redux](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/React-and-Redux)
 
-* [Front End Libraries Projects]()
+* [Front End Libraries Projects](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/Front-End-Libraries-Projects)
