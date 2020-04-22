@@ -7,7 +7,7 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 
 * [jQuery](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/jQuery)
 
-* [Sass]()
+* [Sass](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/Sass)
 
 * [React]()
 
