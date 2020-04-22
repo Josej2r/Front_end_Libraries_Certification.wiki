@@ -31,7 +31,7 @@ __Upcoming Lessons__
 * [Create a Custom Heading](#Custom_Heading)
 * [Add Font Awesome Icons to our Buttons](#Font_Awesome_Icons)
 * [Add Font Awesome Icons to all of our Buttons](#Font_Awesome_Icons_all)
-* [Responsively Style Radio Buttons](#Radio Buttons)
+* [Responsively Style Radio Buttons](#Radio_Buttons)
 * [Responsively Style Checkboxes](#Checkboxes)
 * [Style Text Inputs as Form Controls](#Form_Controls)
 * [Line up Form Elements Responsively with Bootstrap](#Line_up_Form)
@@ -79,10 +79,13 @@ __Upcoming Lessons__
 ### Add Font Awesome Icons to our Buttons 
 <a name="Font_Awesome_Icons_all"></a> 
 ### Add Font Awesome Icons to all of our Buttons
+
 <a name="Radio_Buttons"></a> 
 ### Responsively Style Radio Buttons
+
 <a name="Checkboxes"></a> 
 ### Responsively Style Checkboxes
+
 <a name="Form_Controls"></a> 
 ### Style Text Inputs as Form Controls
 <a name="Line_up_Form"></a> 
