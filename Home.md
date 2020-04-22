@@ -13,6 +13,6 @@ En esta Wiki a forma de apuntes personales para el estudio, se van a ir traducie
 
 * [Redux](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/Redux)
 
-* [React and Redux]()
+* [React and Redux](https://github.com/Josej2r/Front_end_Libraries_Certification/wiki/React-and-Redux)
 
 * [Front End Libraries Projects]()
