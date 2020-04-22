@@ -1,1 +1,18 @@
-Welcome to the Front_end_Libraries_Certification wiki!
+En esta Wiki a forma de apuntes personales para el estudio, se van a ir traduciendo y documentando la información y problemas para la consecución de la certificación de Front End Libraries Certification que ofrece freeCodeCamp.org. 
+
+
+## Indice de Contenidos.
+
+* [Bootstrap]()
+
+* [jQuery]()
+
+* [Sass]()
+
+* [React]()
+
+* [Redux]()
+
+* [React and Redux]()
+
+* [Front End Libraries Projects]()
