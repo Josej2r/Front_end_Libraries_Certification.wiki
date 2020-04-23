@@ -53,22 +53,115 @@ __Upcoming Lessons__
 <a name="Responsive_Design_Bootstrap"></a> 
 ### Use Responsive Design with Bootstrap Fluid Containers
 
+En la sección de HTML5 y CSS de freeCodeCamp creamos una aplicación Cat Photo. Ahora volvamos a ello. Esta vez, lo diseñaremos utilizando el popular framework de CSS Bootstrap.
+
+Bootstrap determinará qué tan ancha es su pantalla y responderá cambiando el tamaño de sus elementos HTML, de ahí el nombre de diseño receptivo.
+
+Con un diseño receptivo, no es necesario diseñar una versión móvil de su estilo web. Se verá bien en dispositivos con pantalla de cualquier ancho.
+
+Puede agregar Bootstrap a cualquier aplicación agregando el siguiente código en la parte superior de su HTML:
+
+```
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous"/>
+```
+En este caso, ya lo hemos agregado para usted a esta página detrás de escena. Tenga en cuenta que usar ``>`` o `` />`` para cerrar la etiqueta de link es aceptable.
+
+Para comenzar, debemos anidar todo nuestro HTML (excepto la etiqueta de link y el elemento de style) en un elemento div con la clase container-fluid.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/use-responsive-design-with-bootstrap-fluid-containers.html)
+
 <a name="Images_Mobile_Responsive"></a> 
 ### Make Images Mobile Responsive 
+
+Primero, agregue una nueva imagen debajo de la existente. Establezca su atributo src en ``https://bit.ly/fcc-running-cats``.
+
+Sería genial si esta imagen pudiera ser exactamente el ancho de la pantalla de nuestro teléfono.
+
+Afortunadamente, con Bootstrap, todo lo que necesitamos hacer es agregar la clase ``img-responsive`` a su imagen. Haga esto, y la imagen debe ajustarse perfectamente al ancho de su página.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/make-images-mobile-responsive.html)
+
 <a name="Center_Text"></a> 
 ### Center Text with Bootstrap
+
+Ahora que estamos usando Bootstrap, podemos centrar nuestro elemento de encabezado para que se vea mejor. Todo lo que necesitamos hacer es agregar es la clase ``text-cente`` a nuestro elemento h2.
+
+Recuerde que puede agregar varias clases al mismo elemento separando cada una de ellas con una espacio como este:
+
+``<h2 class="red-text text-center">your text</h2>``
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="Bootstrap_Button"></a> 
 ### Create a Bootstrap Button
+
+Bootstrap tiene sus propios estilos para elementos de botón, que se ven mucho mejor que los HTML simples.
+
+Crea un nuevo elemento de ``button`` debajo de tu foto grande. Déle las clases ``btn`` y ``btn_default`` , así como el texto "Like".
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="Block_Element"></a> 
 ### Create a Block Element Bootstrap Button
+
+Normalmente, los elementos de sus ``button`` con las clases ``btn`` y ``btn-defualt`` son tan anchos como el texto que contienen. Por ejemplo:
+
+```
+<button class="btn btn-default">Submit</button>
+```
+Este botón sería tan ancho como la palabra "Submit".
+
+Al hacer elementos de bloque con la clase adicional de ``btn-block``, su botón se estirará para llenar todo el espacio horizontal de su página y cualquier elemento que lo siga fluirá a una nueva línea debajo del bloque.
+
+``<button class="btn btn-default btn-block">Submit</button>``
+
+Este botón ocuparía el 100% del ancho disponible.
+
+Tenga en cuenta que estos botones todavía necesitan la clase ``btn``.
+
+Agregue la clase ``btn-block`` de Bootstrap a su botón.
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="Color_Rainbow"></a> 
 ### Taste the Bootstrap Button Color Rainbow
+
+La clase ``btn-primary`` es el color principal que usará en su aplicación. Es útil para resaltar las acciones que desea que realice su usuario.
+
+Reemplace la clase ``btn-default`` por `` btn-primary`` en su botón.
+
+Tenga en cuenta que este botón seguirá necesitando las clases de ``btn`` y ``btn-block``.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
 <a name="Call_out_Optional"></a> 
 ### Call out Optional Actions with btn-info
+
+Bootstrap viene con varios colores predefinidos para botones. La clase ``btn-info`` se usa para llamar la atención sobre acciones opcionales que el usuario puede realizar.
+
+Cree un nuevo botón Bootstrap block-level debajo del botón de Like con el texto "Info", y agregue las clases de ``btn-info`` y ``btn-block`` de Bootstrap.
+
+Tenga en cuenta que estos botones todavía necesitan las clases de btn y btn-block.
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="btn_danger"></a> 
 ### Warn Your Users of a Dangerous Action with btn-danger
+
+Bootstrap viene con varios colores predefinidos para botones. La clase ``btn-danger`` es el color del botón que usará para notificar a los usuarios que el botón realiza una acción destructiva, como eliminar una foto de gato.
+
+Crea un botón con el texto, "Delete" y dale la clase ``btn-danger``.
+
+Tenga en cuenta que estos botones todavía necesitan las clases ``btn`` y ``btn-block``.
+
+El código con la solución se encuentra aquí:[Download]()
+
 <a name="Side_By_Side"></a> 
 ### Use the Bootstrap Grid to Put Elements Side By Side
+
+
+
 <a name="Ditch_Custom"></a> 
 ### Ditch Custom CSS for Bootstrap
 <a name="span"></a> 
