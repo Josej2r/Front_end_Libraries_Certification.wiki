@@ -90,7 +90,7 @@ Recuerde que puede agregar varias clases al mismo elemento separando cada una de
 
 ``<h2 class="red-text text-center">your text</h2>``
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/center-text-with-bootstrap.html)
 
 <a name="Bootstrap_Button"></a> 
 ### Create a Bootstrap Button
@@ -99,7 +99,7 @@ Bootstrap tiene sus propios estilos para elementos de botón, que se ven mucho m
 
 Crea un nuevo elemento de ``button`` debajo de tu foto grande. Déle las clases ``btn`` y ``btn_default`` , así como el texto "Like".
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-bootstrap-button.html)
 
 <a name="Block_Element"></a> 
 ### Create a Block Element Bootstrap Button
@@ -121,7 +121,7 @@ Tenga en cuenta que estos botones todavía necesitan la clase ``btn``.
 
 Agregue la clase ``btn-block`` de Bootstrap a su botón.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-block-element-bootstrap-button.html)
 
 <a name="Color_Rainbow"></a> 
 ### Taste the Bootstrap Button Color Rainbow
@@ -132,7 +132,7 @@ Reemplace la clase ``btn-default`` por `` btn-primary`` en su botón.
 
 Tenga en cuenta que este botón seguirá necesitando las clases de ``btn`` y ``btn-block``.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/taste-the-bootstrap-button-color-rainbow.html)
 
 
 <a name="Call_out_Optional"></a> 
@@ -144,7 +144,7 @@ Cree un nuevo botón Bootstrap block-level debajo del botón de Like con el text
 
 Tenga en cuenta que estos botones todavía necesitan las clases de btn y btn-block.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/call-out-optional-actions-with-btn-info.html)
 
 <a name="btn_danger"></a> 
 ### Warn Your Users of a Dangerous Action with btn-danger
@@ -155,7 +155,7 @@ Crea un botón con el texto, "Delete" y dale la clase ``btn-danger``.
 
 Tenga en cuenta que estos botones todavía necesitan las clases ``btn`` y ``btn-block``.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/warn-your-users-of-a-dangerous-action-with-btn-danger.html)
 
 <a name="Side_By_Side"></a> 
 ### Use the Bootstrap Grid to Put Elements Side By Side
