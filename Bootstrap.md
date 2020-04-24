@@ -220,6 +220,10 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 <a name="Font_Awesome_Icons"></a> 
 ### Add Font Awesome Icons to our Buttons 
+
+
+
+
 <a name="Font_Awesome_Icons_all"></a> 
 ### Add Font Awesome Icons to all of our Buttons
 
