@@ -160,14 +160,64 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Side_By_Side"></a> 
 ### Use the Bootstrap Grid to Put Elements Side By Side
 
+Bootstrap utiliza un sistema de cuadrícula de 12 columnas que facilita la colocación de elementos en filas y especifica el ancho relativo de cada elemento. La mayoría de las clases de Bootstrap se pueden aplicar a un elemento div.
+
+Bootstrap tiene diferentes atributos de ancho de columna que usa dependiendo de qué tan ancha sea la pantalla del usuario. Por ejemplo, los teléfonos tienen pantallas estrechas y las computadoras portátiles tienen pantallas mas anchas.
+
+Tomemos, por ejemplo, la clase ``col-md-*`` de Bootstrap. Aquí, ``md`` significa medio, y ``*`` es un número que especifica cuántas columnas de ancho debe tener el elemento. En este caso, el ancho de columna de una elemento es una pantalla de tamaño mediano, como una computadora portátil.
+
+En la aplicación, Cat Photo que estamos creando, usaremos ``col-xs-*`` donde xs significa extra pequeño ( como una pantalla de teléfono móvil extra pequeña), y ``*`` es el número de columnas que especifica cuántas columnas de ancho el elemento debe ser.
+
+Coloque los botones, Like, Info, Delete uno al lado del otro anidando los tres dentro de un elemento ``<div class="row"> ``, luego cada uno de ellos dentro de un elemento `` <div class="col-xs-4">`` .
+
+La clase fija ``row`` se aplica a un ``div`` y los botones mismos se pueden anidar dentro de ella.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/use-the-bootstrap-grid-to-put-elements-side-by-side.html).
 
 
 <a name="Ditch_Custom"></a> 
 ### Ditch Custom CSS for Bootstrap
+
+Podemos limpiar nuestro código y hacer que nuestra aplicación Cat Photo parezca más convencional usando los estilos integrados de Bootstrap en lugar de los estilos personalizados de que creamos anteriormente.
+
+No se preocupe, habrá más tiempo para personalizar nuestro CSS más adelante.
+
+Elimine las declaraciones de CSS .red-text, p y smaller-image de su elemento style para que las únicas declaraciones que quedan en su elemento de style sea h2 y border-green-thinck.
+
+Luego elimine el elemento p que contiene un enlace muerto. Luego, elimine la clase de red-text de su elemento h2 y reemplácela por la clase ``text-primary``  de bootstrap.
+
+Finalmente, la clase ``smaller-image`` de su primer elemento ``img`` y reemplácela con la clase ``img-responsive``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/ditch-custom-css-for-bootstrap.html)
+
 <a name="span"></a> 
 ### Use a span to Target Inline Elements
+
+Puede usar spans para crear elementos en línea. ¿Recuerdas cuando usamos la clase ``btn-block`` para hacer que el botón llene toda la fila?
+
+Al usar el elemento span en línea, puede colocar varios elementos en la misma línea e incluso diseñar diferentes partes de la misma línea de manera diferente.
+
+Anide la palabra "love" en su elemento "Things cats love" a continuación dentro de un elemento ``span``. Luego, dale a ese lapso la clase de ``text-danger`` para que sea rojo.
+
+Así es como haría esto con el elemento "Top 3 things cats hate":
+
+`` <p>Top 3 things cats <span class="text-danger">hate:</span></p>``
+
+El código son la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/use-a-span-to-target-inline-elements.html)
+
 <a name="Custom_Heading"></a> 
 ### Create a Custom Heading
+
+Haremos un encabezado simple para nuestra aplicación Cat Photo al poner el título y la imagen relajante del gato en la misma fila.
+
+Recuerde, Bootstrap utiliza un sistema de cuadrícula sensible, que facilita colocar elementos en filas y especificar el ancho relativo de cada elemento. La mayoría de clases de Bootstrap se pueden aplicar a un elemento div.
+
+Anide su primera imagen y su elemento h2 dentro de un solo elemento ``<div class = "row">``. Anide su elemento h2 dentro de una ``<div class = "col-xs-8">`` y su imagen en una ``<div class = "col-xs-4">`` para que estén en la misma línea.
+
+¿Te das cuenta de que la imagen ahora tiene el tamaño adecuado para ajustarse a lo largo del texto?.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-custom-heading.html)
+
 <a name="Font_Awesome_Icons"></a> 
 ### Add Font Awesome Icons to our Buttons 
 <a name="Font_Awesome_Icons_all"></a> 
