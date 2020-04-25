@@ -275,8 +275,23 @@ El código con la solución se encuentra aquí: [Download](https://github.com/Jo
 
 <a name="Form_Controls"></a> 
 ### Style Text Inputs as Form Controls
+
+Puede agregar el icono de Font Awesome ``fa-paper-plane`` agregando ``<i class="fa fa-paper-plane"></i>``
+dentro del elemento de button submit.
+
+Dele al campo de entrada de texto la clase ``form-control``
+Dele al botón de submit de su formulario las clases de ``btn`` `` btn-primary``. También dele a ese botón el icono de Font Awesome ``fa-paper-plane``.
+
+Todos los elementos textuales ``<input>``,``<textarea>`` y ``<select>``, con la clase ``.form-control`` teniendo un ancho del 100%.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/style-text-inputs-as-form-controls.html)
+
 <a name="Line_up_Form"></a> 
 ### Line up Form Elements Responsively with Bootstrap
+
+Ahora obtengamos su input de formulario y su bóton
+
+
 <a name="Bootstrap_Headline"></a> 
 ### Create a Bootstrap Headline
 <a name="container_fluid_div"></a> 
