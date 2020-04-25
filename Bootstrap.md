@@ -221,17 +221,57 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Font_Awesome_Icons"></a> 
 ### Add Font Awesome Icons to our Buttons 
 
+Font Awesome es una biblioteca conveniente de íconos. Estos iconos pueden ser wefonts o gráficos vectoriales. Estos iconos se tratan como las fuentes. Puede especificar su tamaño usando píxeles, y asumirán el tamaño de fuente de sus elementos HTML principales.
 
+Puede incluir Font Awesome en cualquier aplicación agregando el siguiente código en la parte superior de su HTLM:
 
+```
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+```
+
+En este caso, ya lo hemos agregado para usted a esta página detrás de la escena. 
+
+El elemento ``i`` se usó originalmente para poner otros elementos en cursiva, pero ahora se usa comúnmente para iconos. Puede agregar las clases Font Awesome al elemento i para convertirlo en un icono por ejemplo:
+
+```
+<i class="fas fa-info-circle"></i>
+```
+Tenga en cuenta que el elemento span también es aceptable para su uso con iconos. 
+
+Use Font Awesome para agregar un ícono de pulgar ``thumbs-up`` al botón de Like , dándole un elemento i con las clases ``fas`` y ``fa-thumbs-up``. Asegúrese de mantener el texto "Like" al lado del icono.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/add-font-awesome-icons-to-our-buttons.html)
 
 <a name="Font_Awesome_Icons_all"></a> 
 ### Add Font Awesome Icons to all of our Buttons
 
+Font Awesome es un biblioteca conveniente de iconos. Estos iconos puedes ser fuentes web o gráficos vectoriales. Estos iconos se tratan como las fuentes. Puede especificar su tamaño utilizando píxeles, y asumirán el tamaño de fuente sus elementos HTML principales.
+
+Use Font Awesome para agregar un icono de círculo de información ``info-circle`` a su botón de información y un icono de ``trash``a su botón de eliminación.
+
+Nota: el elemento ``span`` es una alternativa aceptable al elemento ``i`` para las instrucciones a continuación.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/add-font-awesome-icons-to-all-of-our-buttons.html)
+
 <a name="Radio_Buttons"></a> 
 ### Responsively Style Radio Buttons
 
+También puede usar las clases ``col-xs-*`` de Bootstrap en elementos de ``form``. De esta manera, nuestros botones de opción se distribuirán uniformemente por la página, independientemente de la amplitud de la resolución de la pantalla.
+
+Anide ambos botones de radio dentro de un elemento ``<div class="row"> ``. Luego anide cada uno de ellos dentro de un elemento ``<div class = "col-xs-6"> ``.
+
+Nota: Como recordatorio, los botones de radio son elementos de ``input`` de tipo ``radio``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/responsively-style-radio-buttons.html)
+
 <a name="Checkboxes"></a> 
 ### Responsively Style Checkboxes
+
+Como las clases ``col-xs-*`` de Bootstrap se aplican a todos los elementos de formulario, también puedes usarlas en tus casillas de verificación. De esta manera, las casillas de verificación se distribuirán uniformemente por la página, independientemente de qué tan amplia sea la resolución de la pantalla.
+
+Anide las tres casillas de verificación en un elemento ``<div class = "row">``. Luego anide cada uno de ellos en un elemento ``<div class="col-xs-4"> ``.
+
+El código con la solución se encuentra aquí: [Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/responsively-style-checkboxes.html)
 
 <a name="Form_Controls"></a> 
 ### Style Text Inputs as Form Controls
