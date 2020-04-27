@@ -321,23 +321,115 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 
 <a name="Bootstrap_Row"></a> 
 ### Create a Bootstrap Row
+
+Ahora crearemos una fila Bootstrap para nuestro elementos en línea.
+
+Cree un elemento div debajo de la etiqueta h3 con una clase row.
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-bootstrap-row.html)
+
 <a name="Split_Bootstrap_Row"></a> 
 ### Split Your Bootstrap Row
+
+Ahora que tenemos una fila Bootstrap, dividámosla en dos columnas para alojar nuestros elementos.
+
+Cree dos elementos div dentro de su fila, ambos con la clase ``col-xs-6``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/split-your-bootstrap-row.html)
+
 <a name="Bootstrap_Wells"></a> 
 ### Create Bootstrap Wells
+
+Bootstrap tiene una clase llamada ``well`` que puede crear una sensación visual de profundidad para sus columnas.
+
+Anide un elemento div con la clase well dentro de cada uno de sus elementos ``col-xs-6``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-bootstrap-wells.html)
+
 <a name="Your_Bootstrap_Wells"></a> 
 ### Add Elements within Your Bootstrap Wells
+
+Ahora tenemos varios elementos div en cada columna de nuestra fila. Esto es tan profundo como tendremos que ir. Ahora podemos agregar nuestro elementos de botón.
+
+Anide tres elementos de button dentro de cada uno de sus elementos div.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/add-elements-within-your-bootstrap-wells.html)
+
 <a name="Bootstrap_Button_Style"></a> 
 ### Apply the Default Bootstrap Button Style
+
+Bootstrap tiene otra clase de botón llamada ``btn-default``.
+
+Aplique las clases ``btn`` y ``btn-default`` a cada uno de los elementos de su botón.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/apply-the-default-bootstrap-button-style.html)
+
 <a name="jQuery_Selectors"></a> 
 ### Create a Class to Target with jQuery Selectors
+
+No todas las clases necesitan tener CSS correspondiente. A veces creamos clases solo con el propósito de seleccionar estos elementos más fácilmente usando jQuery.
+
+Dele a cada uno de sus elementos button la clase ``target``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-class-to-target-with-jquery-selectors.html)
+
 <a name="Add_id_Attributes"></a> 
 ### Add id Attributes to Bootstrap Elements 
+
+Recuerde que además de los atributos de clase, puede asignar a cada uno de sus elementos un atributo de identificación ``id``.
+
+Cada id debe ser único para un elemento específico y usarse solo un vez por página.
+
+Vamos a dar una especificación única a cada uno de nuestros elementos div con la clase well.
+
+Recuerda que puedes darle a un elemento una identificación como esta:
+
+``<div class="well" id="center-well"> `` 
+
+Le daremos al well de la izquierda la identificación de ``left-well`` y al de la derecha ``right-well``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/add-id-attributes-to-bootstrap-elements.html)
+
 <a name="Label_Bootstrap_Wells"></a> 
 ### Label Bootstrap Wells
+
+Para ser mas claros, etiquetemos nuestros dos well con sus identificadores.
+
+Encima del well izquierdo, dentro de su elemento ``div`` ``col-xs-6`` agregue un elemento h4 con el texto ``#left-well``.
+
+Encima del well derecho, dentro de su elemento ``div`` ``col-xs-6`` agregue un elemento h4 con el texto ``#rigth-well``
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/label-bootstrap-wells.html)
+
 <a name="Unique_id"></a> 
 ### Give Each Element a Unique id
+
+También queremos poder usar jQuery para apuntar a cada botón por su identificación única.
+
+Dele a cada uno de sus botones una identificación única, comenzando con target1 y terminando con target6.
+
+Asegúrese de que target1 a target3 estén en #left-well, y target4 a target6 estén en #right-well.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/give-each-element-a-unique-id.html)
+
 <a name="Label_Bootstrap_Buttons"></a> 
 ### Label Bootstrap Buttons
+
+
+Al igual que etiquetamos nuestros well, queremos etiquetar nuestros botones.
+
+Dele a cada uno de los elementos de su botón el texto que corresponda al selector de su id.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/label-bootstrap-buttons.html)
+
 <a name="Clarify_Code"></a> 
 ### Use Comments to Clarify Code
+
+Cuando comenzamos a usar jQuery, modificaremos los elementos HTML sin necesidad de cambiarlos realmente en HTML.
+
+Asegurémonos de que todos sepan que en realidad no deberían modificar ninguno de estos códigos directamente.
+
+Recuerde que puede comenzar un comentario con ``<!--`` y finalizar un comentario con ``-->``.
+
+Agregue un comentario en la parte superior de su HTML que diga `` Only change code above this line``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/use-comments-to-clarify-code.html)
