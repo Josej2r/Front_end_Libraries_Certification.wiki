@@ -289,13 +289,36 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Line_up_Form"></a> 
 ### Line up Form Elements Responsively with Bootstrap
 
-Ahora obtengamos su input de formulario y su bóton
+Ahora obtengamos su input de formulario y su button en la misma línea. Haremos esto de la misma manera que antes: usando un elemento div con la class row y otros elementos  div dentro de él usando la clase ``col-xs-*``.
 
+Anide tanto el input de su formulario como el botton submit dentro de un div con la clase row. Anide la entrada input con la clase ``col-xs-7``. Anide el botón de submit en un elemento con la clase ``col-xs-5 ``.
+
+Este es el último desafío que haremos para nuestra aplicación Cat Photo por ahora. !Esperamos que hayas disfrutado aprendiendo Font Awesome, Bootstrap y un diseño receptivo!.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/line-up-form-elements-responsively-with-bootstrap.html)
 
 <a name="Bootstrap_Headline"></a> 
 ### Create a Bootstrap Headline
+
+Ahora construyamos algo desde cero para practicar nuestra habilidades HTML, CSS y Bootstrap.
+
+Construiremos un patio de juegos jQuery, que pronto pondremos en uso en nuestro desafíos jQuery.
+
+Para empezar, cree un elemento h3, con el texto ``jQuery Playground ``.
+
+Colorea tu elemento h3 con la clase de Bootstrap text-primary y céntralo con la clase text-center de Bootstrap.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/create-a-bootstrap-headline.html).
+
 <a name="container_fluid_div"></a> 
 ### House our page within a Bootstrap container-fluid div
+
+Ahora, asegurémonos de que todo el contenido de su página responda a dispositivos móviles.
+
+Anidemos su elemento h3 dentro de un elemento div con la clase ``container-fluid``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Bootstrap_Codes/house-our-page-within-a-bootstrap-container-fluid-div.html)
+
 <a name="Bootstrap_Row"></a> 
 ### Create a Bootstrap Row
 <a name="Split_Bootstrap_Row"></a> 
