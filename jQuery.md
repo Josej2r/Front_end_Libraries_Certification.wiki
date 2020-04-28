@@ -28,9 +28,38 @@ __Upcoming Lessons__
 
 <a name="Ready_Work"></a>
 ### Learn How Script Tags and Document Ready Work.
+Ahora estamos listos para aprender jQuery, la herramienta JavaScript más popular de todos los tiempos.
+
+Antes de que podamos comenzar a usar jQuery, necesitamos agregar algunas cosas a nuestro HTML.
+
+Primero, agregue un elemento de ``script`` en la parte suprior de su página. Asegúrese de cerrarlo en la siguiente línea.
+
+Su navegador ejecutará cualquier JavaScript dentro de un elemento de script, incluido jQuery.
+
+Dentro de su elemento de ``script``, agregue este código: ``$(document).ready(function() {`` a su script. Luego ciérrelo en la siguiente línea ( aún dentro de su elemento script) con : ``});``.
+
+ Aprenderemos más sobre las ``function`` más adelante. Lo importante es saber que el código que coloque dentro de estas functions se ejecutará tan pronto como su navegador haya cargado su página.
+
+Esto es importante porque sin una `` document ready function``, su código puede ejecutarse antes de que se procese su HTML, lo que causaría errores.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/learn-how-script-tags-and-document-ready-work.html)
 
 <a name="Using_jQuery"></a>
 ### Target HTML Elements with Selectors Using jQuery
+
+Ahora tenemos una `` document ready function ``.
+
+Ahora escribamos nuestra primera declaración jQuery. Todas las funciones de jQuery comienzan con un $, generalmente denominado operador de dólar o bling.
+
+jQuery a menudo selecciona un elemento HTML con un selector, luego hace algo a ese elemento.
+
+Por ejemplo, hagamos que todos los elementos ``button`` reboten. Simplemente agregue este código dentro de su función document ready:
+
+`` $("button").addClass("animated bounce");`` 
+
+Tenga en cuenta que ya hemos incluido la biblioteca jQuery y Animate.css en segundo plano para que pueda usarla en el editor. Entonces está utilizando jQuery para aplicar la clase ``bounce`` de Animate.css a los elementos button.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-html-elements-with-selectors-using-jquery.html)
 
 <a name="Class_Using_jQuery"></a>
 ### Target Elements by Class Using jQuery
