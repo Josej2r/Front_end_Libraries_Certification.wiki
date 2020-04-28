@@ -66,7 +66,7 @@ __Upcoming Lessons__
 ### Clone an Element Using jQuery
 
 <a name="Target_Parent"></a>
-Target the Parent of an Element Using jQuery
+### Target the Parent of an Element Using jQuery
 
 <a name="Target_Children"></a>
 ### Target the Children of an Element Using jQuery
