@@ -177,25 +177,118 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Change_Text"></a>
 ### Change Text Inside an Element Using jQuery
 
+Con jQuery, puede cambiar el texto entre las etiquetas de inicio y fin de un elemento. Incluso puedes cambiar el marcado HTML.
 
+jQuery permite una función llamada ``.html()`` que le permite agregar etiquetas HTML y texto dentro de un elemento. Cualquier contenido previamente dentro del elemento será reemplazado completamente con el contenido que proporcione usando esta función.
+
+Así es como reescribiría y enfatizaría el texto de nuestro encabezado:
+
+`` $("h3").html("<em>jQuery Playground</em>");``
+
+jQuery también tiene una función similar llamada ``.text()`` que solo altera el texto sin agregar etiquetas. En otras palabras, esta función no evaluará ninguna etiqueta HTML que le haya pasado, sino que la tratará como el texto con el que desea reemplazar el contenido existente.
+
+Cambie el botón con id target4 enfatizando su texto.
+
+[Vea la documentación web de MDN para ``<em>``](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em) para conocer la diferencia entre ``<i>`` y ``<em>`` y sus usos.
+
+Tenga en cuenta que si bien la etiqueta <i> se ha usado tradicionalmente para enfatizar el texto, desde entonces se ha adoptado para usarla como etiqueta para iconos. La etiqueta <em> ahora es ampliamente aceptada como etiqueta de énfasis. Cualquiera de los dos trabajará para este desafío.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/change-text-inside-an-element-using-jquery.html)
 
 <a name="Remove_Element"></a>
 ### Remove an Element Using jQuery
 
+Ahora eliminemos un elemento HTML de su página usando jQuery.
+
+jQuery tiene una función llamada ``.remove()`` que eliminará un elemento HTML por completo.
+
+Elimine el elemento target4 de la página utilizando la función ``.remove()``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/remove-an-element-using-jquery.html)
+
 <a name="appendTo"></a>
 ### Use appendTo to Move Elements with jQuery
+
+Ahora intentemos mover elementos de un ``div`` a otro.
+
+jQuery tiene una función llamada ``appendTo()`` que le permite seleccionar elementos HTML y agregarlos a otro elemento.
+
+Por ejemplo, si quisiéramos mover target4 de nuestro well derecho al izquierdo usaríamos: 
+`` $("#target4").appendTo("#left-well");``
+
+Mueve tu elemento target2 del well izquierdo al derecho.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/use-appendto-to-move-elements-with-jquery.html)
+
 
 <a name="Clone"></a>
 ### Clone an Element Using jQuery
 
+Además de mover elementos, también puede copiarlos de un lugar a otro.
+
+jQuery tiene una función llamada ``clone()`` que hace una copia de un elemento.
+
+Por ejemplo, si quisiéramos copiar ``target2`` de nuestro well izquierdo al derecho usaríamos:
+
+``` $("#target2").clone().appendTo("#right-well"); ```
+
+Notaste que esto implica unir dos funciones jQuery. Esto se llama encadenamiento de funciones y es una forma conveniente de hacer las cosas con jQuery.
+
+Clone su elemento target5 y agréguelo a su well izquierdo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/clone-an-element-using-jquery.html)
+
 <a name="Target_Parent"></a>
 ### Target the Parent of an Element Using jQuery
+
+Cada elemento HTML tiene un elemento ``parent`` del cual ``inherits `` sus propiedades.
+
+Por ejemplo, su elemento ``jQuery Playground `` ``h3`` tiene el elemento padre de `` <div class="container-fluid">``, que a su vez tiene el ``body`` como padre.
+
+jQuery tiene una función llamada ``parent()`` que le permite acceder al padre de cualquier elemento que haya seleccionado.
+
+Aquí hay un ejemplo de cómo usaría la función ``parent()`` si quisiera darle al elemento padre del well izquierdo un color de fondo azul:
+
+``` $("#left-well").parent().css("background-color", "blue")```
+
+Dale al padre del elemento #target1 un color de fondo rojo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-the-parent-of-an-element-using-jquery.html)
 
 <a name="Target_Children"></a>
 ### Target the Children of an Element Using jQuery
 
+Cuando los elementos HTML se colocan un nivel por debajo de otro, se denominan elementos secundarios de ese elemento. Por ejemplo, los elementos de botón en este desafío con el texto `` #target1", "#target2" y "#target3`` son todos elementos secundarios del elemento ``<div class = "well" id = "left-well">``.
+
+jQuery tiene una función llamada ``children()`` que le permite acceder a los hijos de cualquier elemento que haya seleccionado.
+
+Aquí hay un ejemplo de cómo usaría la función ``children()`` para dar a los hijos de su elemento del well izquierdo el color azul:
+
+`` $("#left-well").children().css("color", "blue")``
+
+Dale a todos los hijos de tu elemento well derecho el color orange.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-the-children-of-an-element-using-jquery.html)
+
 <a name="Specific_Child"></a>
 ### Target a Specific Child of an Element Using jQuery
+
+Ya hemos visto por qué los atributos de identificación son tan convenientes para la orientación con selectores jQuery. Pero no siempre tendrá identificadores tan buenos para trabajar.
+
+Afortunadamente, jQuery tiene algunos elementos otros trucos para apuntar a los elementos correctos.
+
+jQuery usa selectores CSS para seleccionar elementos. El selector de CSS `` target:nth-child(n)`` le permite seleccionar todos los elementos enésimos con la clase de destino o el tipo de elemento.
+
+Así es como le daría al tercer elementos en cada well la clase bounce:
+
+`` $(".target:nth-child(3)").addClass("animated bounce");``
+
+Haga que el segundo hijo en cada uno de sus elementos  rebote. Debe seleccionar los elementos secundarios de los elementos con la clase de ``target``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-a-specific-child-of-an-element-using-jquery.html)
+
+
+
 
 <a name="Even_Elements"></a>
 ### Target Even Elements Using jQuery
