@@ -287,11 +287,30 @@ Haga que el segundo hijo en cada uno de sus elementos  rebote. Debe seleccionar 
 
 El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-a-specific-child-of-an-element-using-jquery.html)
 
-
-
-
 <a name="Even_Elements"></a>
 ### Target Even Elements Using jQuery
 
+También puede orientar elementos según sus posiciones utilizando: selectores ``:odd`` o ``:even``.
+
+Tenga en cuenta que jQuery está indexado a cero, lo que significa que el primer elemento de una selección tiene una posición de 0. Esto puede ser un poco confuso ya que, de forma contraintuitiva,  :odd selecciona el elemento (posición 1), cuarto elemento (posición 3), y así.
+
+Aquí le mostramos cómo enfocaría todos los elementos impares con la clase ``target`` y les daría clases:
+
+`` $(".target:odd").addClass("animated shake");``
+
+Intente seleccionar todos los elementos target pares y darles las clases ``animated`` y ``shake``. Recuerde que incluso se refiere a la posición de los elementos con un sistema basado en zero-base.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/target-even-elements-using-jquery.html)
+
 <a name="Modify"></a>
 ### Use jQuery to Modify the Entire Page
+
+Hemos terminado de jugar con nuestro pario de jQuery. Vamos derribarlo.
+
+jQuery también puede apuntar al elemento del ´´body``.
+
+Así es como haríamos que todo el cuerpo se desvaneciera: ``$("body").addClass("animated fadeOut");``.
+
+Pero hagamos algo más dramático. Agregue las clases ``animated`` y ``hinge`` a su elemento ``body``.
+
+El código con la solución se encuentra aquí:[Download]()
