@@ -15,7 +15,7 @@ Esta sección presenta las características básicas de Sass.
 __Upcoming Lessons__
 
 * [Store Data with Sass Variables](#Store_Data)
-* [Nest CSS with Sass](#Nest )
+* [Nest CSS with Sass](#Nest)
 * [Create Reusable CSS with Mixins](#Reusable_CSS)
 * [Use @if and @else to Add Logic To Your Styles](#Logic)
 * [Use @for to Create a Sass Loop](#Loop)
@@ -28,7 +28,7 @@ __Upcoming Lessons__
 <a name="Store_Data"></a>
 ### Store Data with Sass Variables
 
-<a name="Nest "></a>
+<a name="Nest"></a>
 ### Nest CSS with Sass
 
 <a name="Reusable_CSS"></a>
