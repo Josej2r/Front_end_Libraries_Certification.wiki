@@ -28,11 +28,106 @@ __Upcoming Lessons__
 <a name="Store_Data"></a>
 ### Store Data with Sass Variables
 
+Una característica de Sass que es diferente de CSS es que usa variables. Se declaran y configuran para almacenar datos de forma similar a JavaScript.
+
+En JavaScript, las variables se definen con las palabras clave ``let`` y ``const``. En Sass, las variables comienzan con un ``$`` seguido del nombre de la variable.
+
+Aquí hay una par de ejemplos:
+
+```
+$main-fonts: Arial, sans-serif;
+$headings-color: green;
+
+//To use variables:
+h1 {
+  font-family: $main-fonts;
+  color: $headings-color;
+}
+```
+Un ejemplo en el que las variables son útiles es cuando varios elementos deben ser el mismo color. Si se cambia ese color, el único lugar para editar el código es el valor variable.
+
+Cree una variable ``$text-color`` y configúrela en rojo. Luego cambie el valor de la propiedad de valor ``color`` para ``.blog-post`` y ``h2`` a la variable ``$text-color ``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/store-data-with-sass-variables.html)
+
 <a name="Nest"></a>
 ### Nest CSS with Sass
 
+Sass permite anidar reglas CSS, que es una forma útil de organizar una hoja de estilo.
+
+Normalmente, cada elemento está dirigido a una línea diferente para darle estilo, así:
+
+```
+nav {
+  background-color: red;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+}
+```
+Para un proyecto grande, el archivo CSS tendrá muchas líneas y reglas. Aquí es donde la anidación puede ayudar a organizar su código al colocar reglas de estilo secundario dentro de los elementos principales respectivos:
+
+```
+nav {
+  background-color: red;
+
+  ul {
+    list-style: none;
+
+    li {
+      display: inline-block;
+    }
+  }
+}
+```
+Use la técnica de anidación que se muestra arriba para reorganizar las reglas CSS para ambos elementos secundarios del elemento ``.blog-post``. Para fines de prueba el ``h1`` debe aparecer antes que el elemento ``p``,
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/nest-css-with-sass.html)
+
 <a name="Reusable_CSS"></a>
 ### Create Reusable CSS with Mixins
+
+En Sass, un mixin es un grupo de declaraciones CSS que se pueden reutilizar en toda la hoja de estilos.
+
+Las nuevas funciones de CSS toman tiempo antes de que se adopten por completo y estén listas para usar en todos los navegadores. A medida que se agregan características a los navegadores, las reglas CSS que las usan pueden necesitar prefijos de proveedor. Considere "box-shadow":
+
+```
+div {
+  -webkit-box-shadow: 0px 0px 4px #fff;
+  -moz-box-shadow: 0px 0px 4px #fff;
+  -ms-box-shadow: 0px 0px 4px #fff;
+  box-shadow: 0px 0px 4px #fff;
+}
+```
+Es una gran cantidad de tipeo reescribir esta regla para todos los elementos que tienen una ``box-shadow``, o cambiar cada valor para probar diferentes efectos. Los mixins son como funciones para CSS. Aquí está cómo escribir uno:
+
+```
+@mixin box-shadow($x, $y, $blur, $c){ 
+  -webkit-box-shadow: $x $y $blur $c;
+  -moz-box-shadow: $x $y $blur $c;
+  -ms-box-shadow: $x $y $blur $c;
+  box-shadow: $x $y $blur $c;
+}
+```
+
+La definición comienza con ``mixin`` seguido de un nombre personalizado. Los parámetros ($x, $y, $blur, and $c) son opcionales.Ahora, cada vez que se necesita una regla de ``box-shadow``, solo una línea que llama al mixin reemplaza tener que escribir todos los prefijos de proveedor. Se llama a un mixin con la directiva ``@include``:
+
+```
+div {
+  @include box-shadow(0px, 0px, 4px, #fff);
+}
+```
+Escribe un mixin para ``border-radius`` y dele un parámetro ``$radius``. Debería usar todos los prefijos de proveedor del ejemplo. Luego use el mixin de border-radius para darle al ejemplo ``#awesome`` un radio de borde de 15px.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
+
 
 <a name="Logic"></a>
 ### Use @if and @else to Add Logic To Your Styles 
