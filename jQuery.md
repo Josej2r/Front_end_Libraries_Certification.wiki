@@ -313,4 +313,4 @@ Así es como haríamos que todo el cuerpo se desvaneciera: ``$("body").addClass(
 
 Pero hagamos algo más dramático. Agregue las clases ``animated`` y ``hinge`` a su elemento ``body``.
 
-El código con la solución se encuentra aquí:[Download]()
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/jQuery_Codes/use-jquery-to-modify-the-entire-page.html)
