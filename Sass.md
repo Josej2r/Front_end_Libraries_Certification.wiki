@@ -124,16 +124,90 @@ div {
 ```
 Escribe un mixin para ``border-radius`` y dele un parámetro ``$radius``. Debería usar todos los prefijos de proveedor del ejemplo. Luego use el mixin de border-radius para darle al ejemplo ``#awesome`` un radio de borde de 15px.
 
-El código con la solución se encuentra aquí:[Download]()
-
-
-
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/create-reusable-css-with-mixins.html)
 
 <a name="Logic"></a>
 ### Use @if and @else to Add Logic To Your Styles 
 
+La directiva ``@if`` en Sass es útil para probar un caso específico: funciona igual que la instrucción if JavaScript.
+
+```
+@mixin make-bold($bool) {
+  @if $bool == true {
+    font-weight: bold;
+  }
+}
+```
+Y al igual que en JavaScript, ``@else if`` y ``@else`` prueban más condiciones:
+
+```
+@mixin text-effect($val) {
+  @if $val == danger {
+    color: red;
+  }
+  @else if $val == alert {
+    color: yellow;
+  }
+  @else if $val == success {
+    color: green;
+  }
+  @else {
+    color: black;
+  }
+}
+```
+
+Cree un mixin llamado ``border-stroke `` que tome un parámetro ``$val``. El mixin debe verificar las siguientes condiciones usando ``@if``, ``@else if``y ``@else``:
+
+```
+light - 1px solid black
+medium - 3px solid black
+heavy - 6px solid black
+```
+Sí, ``$val`` no es ``light``, ``medium`` o ``heavy``, el borde debe establecerse en ``none``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/use-if-and-else-to-add-logic-to-your-styles.html)
+
 <a name="Loop"></a>
 ### Use @for to Create a Sass Loop
+
+La directiva ``@for`` agrega estilos en bucle muy similares a un bucle for en JavaScript.
+
+``@for`` se usa de dos maneras: "inicio hasta final" o "principio a fin". La principal diferencia es que el inicio hasta el final , excluye el número final como parte del recuento, y el principio a fin incluye el número final como parte del recuento.
+
+Aquí un ejemplo de through (incluye el último número):
+
+```
+@for $i from 1 through 12 {
+  .col-#{$i} { width: 100%/12 * $i; }
+}
+```
+
+la parte ``#{$i}`` es la sintaxis para combinar una variable ``i`` con texto para formar una cadena. Cuando el archivo Sass se convierte a CSS, se ve así:
+
+```
+.col-1 {
+  width: 8.33333%;
+}
+
+.col-2 {
+  width: 16.66667%;
+}
+
+...
+
+.col-12 {
+  width: 100%;
+}
+```
+
+Esta es una forma poderosa de crear un diseño de cuadrícula. Ahora tiene doce opciones para anchos de columna disponibles como clases CSS.
+
+Escribe una directiva ``@for`` que tome una variable ``$j`` que va del 1 al 6.( en vez de usar through  seria to)
+
+Debería crear 5 clases llamadas ``text-1`` a ``text-5`` donde cada una tiene un tamaño de fuente establecido en 15px multiplicado por el índice.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/use-for-to-create-a-sass-loop.html)
 
 <a name="List"></a>
 ### Use @each to Map Over Items in a List
