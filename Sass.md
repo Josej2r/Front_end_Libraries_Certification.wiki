@@ -212,7 +212,7 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="List"></a>
 ### Use @each to Map Over Items in a List
 
-El último desafío mostró cómo la directiva ´´@for`` usa un valor inicial y final para recorrer un cierto número de veces. Sass también ofrece la directiva ``@each`` que recorrer cada elemento en un lista o mapa. En cada iteración, la variable se asigna al valor actual de lista o mapa.
+El último desafío mostró cómo la directiva ``@for`` usa un valor inicial y final para recorrer un cierto número de veces. Sass también ofrece la directiva ``@each`` que recorrer cada elemento en un lista o mapa. En cada iteración, la variable se asigna al valor actual de lista o mapa.
 
 ```
 @each $color in blue, red, green {
