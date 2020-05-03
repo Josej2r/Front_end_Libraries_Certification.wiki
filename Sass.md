@@ -212,11 +212,108 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="List"></a>
 ### Use @each to Map Over Items in a List
 
+El último desafío mostró cómo la directiva ´´@for`` usa un valor inicial y final para recorrer un cierto número de veces. Sass también ofrece la directiva ``@each`` que recorrer cada elemento en un lista o mapa. En cada iteración, la variable se asigna al valor actual de lista o mapa.
+
+```
+@each $color in blue, red, green {
+  .#{$color}-text {color: $color;}
+}
+```
+Un mapa tiene una sintaxis ligeramente diferente. Aquí hay un ejemplo:
+```
+$colors: (color1: blue, color2: red, color3: green);
+
+@each $key, $color in $colors {
+  .#{$color}-text {color: $color;}
+}
+```
+Tenga en cuenta que la variable ``$key`` es necesaria para hacer referencia a las claves en el mapa. De lo contrario, el CSS compilado tendría ``color1, color2`` ... en el. Los dos ejemplos de código anteriores se convierten en el siguiente CSS:
+```
+.blue-text {
+  color: blue;
+}
+
+.red-text {
+  color: red;
+}
+
+.green-text {
+  color: green;
+}
+```
+Escriba una directiva ``@each`` que pase por una lista: ``blue, black, red`` y asigne a cada variable a una clase ``.color-bg`` donde la parte de "color" cambia para cada elemento. Cada clase debe establecer el color de fondo del color respectivo.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/use-each-to-map-over-items-in-a-list.html).
+
 <a name="while"></a>
 ### Apply a Style Until a Condition is Met with @while
+
+La directiva ``@while`` es una opción con una funcionalidad similar al bucle while de JavaScript. Crea reglas CSS hasta que se cumpla una condición.
+
+El desafío ``@for`` dio un ejemplo para crear un sistema de cuadrícula simple. Esto también puede funcionar con ``@while``.
+
+```
+$x: 1;
+@while $x < 13 {
+  .col-#{$x} { width: 100%/12 * $x;}
+  $x: $x + 1;
+}
+```
+
+Primero defina una variable ``$x`` y configúrela en 1.Luego, use la directiva @while para crear un sistema de cuadrícula mientras ``$x`` es menos que 13. Después de configurar la regla CSS para el ancho, ``$x`` se incrementa en 1 para evitar un bucle infinito.
+
+Use ``@while`` para crear una serie de clases con diferentes tamaños de fuente ``font-size``.
+
+Debe haber 5 clases diferentes de ``text-1`` hasta ``text-5``. Luego establezca el font-size en 15 px multiplicado por el número de índice actual. Asegúrate de evitar un bucle infinito.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/apply-a-style-until-a-condition-is-met-with-while.html)
 
 <a name="Split"></a>
 ### Split Your Styles into Smaller Chunks with Partials
 
+Los _partials_ en Sass son archivos separados que contienen segmentos de código CSS. Estos se importan y se usan en otros archivos Sass. Esta es una excelente manera de agrupar código similar en un módulo para mantenerlo organizado.
+
+Los nombres para los partials comienzan con el carácter de subrayado ``_`` que le dice a Sass que es un pequeño segmento de CSS y que no debe convertirlo en un archivo CSS. Además, los archivos Sass terminan con la extensión de .scss. Para llevar el código parcial a otro archivo Sass, usa la directiva ``@import``.
+
+Por ejemplo, si todos sus mixins se guardan en un parcial llamado ``_mixins.scss``, y se necesitan en el archivo "main.css", esta es la forma de usarlo en el archivo principal:
+
+```
+// In the main.scss file
+
+@import 'mixins'
+```
+Tenga en cuenta que el subrayado y la extensión de archivo no son necesarios en la declaración de importación: Sass entiende que es parcial. Una vez que se importa un parcial a un archivo, todas las variables, mixins y otros códigos están disponibles para su uso.
+
+Escriba una intrucción ``@import`` para importar un parcial llamado ``_variables.scss`` en el archivo main.scss.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/split-your-styles-into-smaller-chunks-with-partials.html)
+
 <a name="Extend"></a>
 ### Extend One Set of CSS Styles to Another Element
+
+Sass tiene una característica llamada ``extend`` que facilita tomar prestadas las reglas CSS de un elemento y construir sobre ellas en otro.
+
+Por ejemplo, el siguiente bloque de reglas CSS diseña una clase ``.panel``. Tiene un ``background-color``, ``height `` y ``border``.
+
+```
+.panel{
+  background-color: red;
+  height: 70px;
+  border: 2px solid green;
+}
+```
+
+Ahora quieres otro panel llamado ``.big-panel``. Tiene la mismas propiedades base que el ``.panel``, pero también necesita un ``width `` y un ``font-size``. Es posible copiar y pegar las reglas CSS iniciales de .panel, pero el código se vuelve repetitivo a medida que agrega más tipos de paneles. La directiva ``extend`` es una manera simple de reutilizar las reglas escritas para un elemento, luego agrega más para otro:
+
+```
+.big-panel{
+  @extend .panel;
+  width: 150px;
+  font-size: 2em;
+}
+```
+El ``.big-panel `` tendrá las mismas propiedades que .panel`` además de los nuevos estilos.
+
+Haga una clase ``.info-important`` que extienda ``.info`` y que también tenga un ``background-color`` establecido como magenta.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/Sass_Codes/extend-one-set-of-css-styles-to-another-element.html)
