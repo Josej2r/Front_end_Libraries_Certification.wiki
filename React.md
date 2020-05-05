@@ -56,25 +56,109 @@ __Upcoming Lessons__
 * [Use Array.filter() to Dynamically Filter an Array](#Dynamically_Filter)
 * [Render React on the Server with renderToString](#renderToString)
 
-
-
 <a name="Simple_JSX"></a> 
 ### Create a Simple JSX Element
+
+__Introducción__: React es una biblioteca vista de código abierto creada y mantenida por Facebook. Es una gran herramienta para representar la interfaz de usuario (UI) de las aplicaciones web modernas.
+
+React utiliza una extensión de sintaxis de JavaScript llamada JSX que le permite escribir HTML directamente dentro de JavaScript. Esto tiene varios beneficios. Le permite utilizar todo el poder programático de JavaScript dentro de HTML y le ayuda a mantener su código legible. En su mayor parte, JSX es similar al HTML que ya ha aprendido, sin embargo, hay algunas diferencias clave que se cubrirán a lo largo de estos desafíos.
+
+Por ejemplo, debido a que JSX es una extensión sintáctica de JavaScript, puede escribir JavaScript directamente dentro de JSX. Para hacer esto, simplemente incluya el código que desea que se trate como JavaScript entre llaves ``{ 'this is treated as JavaScript code' }``. Tenga esto en cuenta, ya que se usa en varios desafíos futuros.
+
+Sin embargo, debido a que JSX no es JavaScript válido, el código JSX debe compilarse en JavaScript. El transpilador Babel es una herramienta popular para este proceso. Para su comodidad, ya se agregó detrás de escena para estos desafíos. Si usted escribe JSX sintácticamente inválido, verá que la primera prueba en estos desafíos falla.
+
+Vale la pena señalar que bajo el capó, los desafíos están llamando a ``ReactDOM.render(JSX, document.getElementById('root'))``. Esta llamada a la función es lo que coloca su JSX en la representación ligera del DOM del propio React. Luego, React utiliza instantáneas de su propio DOM para optimizar la actualización de solo partes especificas del DOM real.
+
+Instrucciones: el código actual usa JSX para asignar un elemento ``<div>``  a la constante JSX. Reemplace el div con un elemento h1 y agregue el texto Hello JSX! .
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-simple-jsx-element.html)
 
 <a name="Complex_JSX"></a> 
 ### Create a Complex JSX Element
 
+En el último desafío fue un ejemplo simple de JSX, pero JSX también puede representar HTML más complejo.
+
+Una cosa importante que debe saber sobre JSX anidado es que debe devolver un solo elemento. 
+
+Este elemento principal envolvería todos los demás niveles de elementos anidados.
+
+Por ejemplo, varios elementos de JSX escritos como herramientas sin elemento contenedor primario no se transpilarán.
+
+Aquí hay un ejemplo:
+
+__JSX válido__
+```
+<div>
+  <p>Paragraph One</p>
+  <p>Paragraph Two</p>
+  <p>Paragraph Three</p>
+</div>
+```
+
+__JSX no válido__ 
+
+```
+<p>Paragraph One</p>
+<p>Paragraph Two</p>
+<p>Paragraph Three</p>
+```
+
+Define una nueva constante JSX que represente un div que contenga los siguientes elementos en orden:
+
+Un h1, un p y una lista que contenga tres elementos li. Puede incluir cualquier texto dentro de cada elemento.
+
+__Nota__: Al representar múltiples elementos como este, puede envolverlo todos entre paréntesis, pero no es estrictamente necesario. Observe también que este desafío utiliza una etiqueta <div> para envolver todos los elementos secundarios dentro de un único elemento primario. Si elimina el div, el JSX ya no se transpilará. Tenga en cuenta, ya que también se aplicará cuando devuelve elementos JSX en componentes React.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-complex-jsx-element.html)
+
 <a name="Comments"></a> 
 ### Add Comments in JSX
+
+JSX es una sintaxis que se compila en JavaScript válido. A veces, para facilitar la lectura, es posible que deba agregar comentarios a su código. Como la mayoría de los lenguajes de programación, JSX tiene su propia forma de hacer esto.
+
+Para poner comentarios dentro de JSX, usa la sintaxis ``{/* */} `` para ajustar el texto del comentario.
+
+ El editor de código tiene un elemento JSX similar al que creó en el último desafío. Agregue un comentario en algún lugar dentro del elemento div proporcionado, sin modificar los elementos h1 o p existentes.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/add-comments-in-jsx.html)
+
 
 <a name="Render"></a> 
 ### Render HTML Elements to the DOM
 
+Hasta ahora hemos aprendido que JSX es una herramienta conveniente para escribir HTML legible dentro de JavaScript. Con React, podemos renderizar este JSX directamente al DOM HTML usando la API de renderizado de React conocida como ReactDOM.
+
+ReactDOM ofrece un método simple para representar elementos React ante el DOM que se ve así: ``ReactDOM.render(componentToRender, targetNode)``,  donde el primer argumento es el elemento o componente React que desea representar, y el segundo argumento es el nodo DOM al que desea representar el componente.
+
+Como era de esperar, se debe llamar a ReactDOM.render() después de las declaraciones de elementos JSX, al igual que debe declarar las variables antes de usarlas.
+
+El editor de código tiene un componente JSX simple. Use el método ReactDOM.render() para representar este componente en la página. Puede pasar elementos JSX definidos directamente como primer argumento y usar ``document.getElementById ()`` para seleccionar el nodo DOM para representarlos. Hay un ``div`` con ``id='challenge-node'`` disponible para su uso. Asegúrese de no cambiar la constante JSX.
+
+Ejemplo y solución:
+```
+ReactDOM.render(JSX, document.getElementById("challenge-node"));
+```
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/render-html-elements-to-the-dom.html)
+
 <a name="Define"></a> 
 ### Define an HTML Class in JSX
 
+Ahora que se siente cómodo escribiendo JSX, es posible que se pregunte cómo difiere del HTML.
+
+Hasta ahora, puede parecer que HTML y JSX son exactamente lo mismo.
+
+Una diferencia clave en JSX es que ya no puede usar la  palabra ``class`` para definir clases HTML. Esto se debe a que ``class`` es una palabra reservada en JavaScript. En cambio, JSX usa ``className``.
+
+De hecho, la convención de nomenclatura para todos los atributos HTML y referencias de eventos en JSX se utiliza camelCase. Por ejemplo, un evento en JSX es ``onClick`` en lugar de ``onclick``. Del mismo modo, ``onchange`` se convierte en ``onChange``. Si bien esta es una diferencia sutil, es importante tenerla en cuenta para avanzar.
+
+Aplique una clase de ``myDiv`` al ``div`` proporcionado en el código JSX.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/define-an-html-class-in-jsx.html)
+
 <a name="Self_Closing"></a> 
 ### Learn About Self-Closing JSX Tags
+
+
 
 <a name="Create_Stateless"></a> 
 ### Create a Stateless Functional Component
