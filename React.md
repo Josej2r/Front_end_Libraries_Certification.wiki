@@ -158,16 +158,94 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Self_Closing"></a> 
 ### Learn About Self-Closing JSX Tags
 
+Hasta ahora, ha visto cómo JSX difiere de HTML en una forma clave con el uso de ``className`` y ``class`` para definir clases en HTML.
 
+Otra forma importante en la que JSX difiere de HTML es en la idea de la etiqueta de cierre automático.
+
+En HTML, casi todas la etiquetas tiene una etiqueta de apertura y una de cierre: ``<div></div>``, la etiqueta de cierre siempre tiene una barra diagonal antes del nombre del a etiqueta que está cerrando. Sin embargo, hay instancias especiales en HTML llamadas ``self-closing tags`` o etiquetas que no requieren tanto una etiqueta de apertura como una de cierre antes de que pueda  comenzar otra etiqueta. 
+
+Por ejemplo, la etiqueta de salto de línea se puede escribir como ``<br>`` o ``<br />``,pero nunca se debe escribir como ``<br> </br>``, ya que no contiene ningún contenido.
+
+En JSX, las reglas son un poco difirentes. Cualquier elemento JSX puede escribirse con una etiqueta de cierre automático, y cada elemento debe cerrarse. La etiqueta de salto de línea, por ejemplo, siempre debe escribirse como ``<br />`` para que sea JSX válido que se pueda transpilar. Una ``<div>``, por otro lado, puede escribirse como ``<div /> o ``<div> </div>``. La diferencia es que en la primera versión de sintaxis no hay forma de incluir nada en ``<div />``. Verá en desafíos posteriores que esta sintaxis es útil al representar componentes React.
+
+Solucione los errores en el editor de código para que sea JSX válido y se transpile correctamente. Asegúrese de no cambiar ninguno de los contenidos, solo necesita cerrar las etiquetas donde se necesitan.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/learn-about-self-closing-jsx-tags.html).
 
 <a name="Create_Stateless"></a> 
 ### Create a Stateless Functional Component
 
+Los componentes son el núcleo de React. Todo en React es un componente y aquí aprenderás cómo crear uno.
+
+Hay dos formas de crear un componente React. La primera forma es usar una función de JavaScript. La definición de un componente de esta manera crea un componente funcional sin estado. El concepto de estado en una aplicación se cubrirá en desafíos posteriores. Por ahora, piense en un componente sin estado como uno que puede recibir datos y representarlos, pero no gestiona ni realiza un seguimiento de los cambios en esos datos. (Cubriremos la segunda forma de crear un componentes React en el próximo desafío).
+
+Para crear un componente con una función, simplemente escriba una función de JavaScript que devuelva JSX o nulo. Una cosa importante a tener en cuenta es que React requiere que el nombre de su función comience con una letra mayúscula. Aquí hay un ejemplo de componente funcional sin estado que se asigna una clase HTML en JSX:
+
+```
+// After being transpiled, the <div> will have a CSS class of 'customClass'
+const DemoComponent = function() {
+  return (
+    <div className='customClass' />
+  );
+};
+```
+
+Debido a que un componente JSX representa HTML, puede juntar varios componentes para crear una página HTML más compleja. Esta es una de las principales ventajas de la arquitectura de componentes que proporciona React. Le permite componer su IU a partir de muchos componentes separados y aislados. Esto facilita la creación y el mantenimiento de interfaces de usuarios complejas.
+
+El editor de código tiene una función llamada MyComponent. Complete esta función para que devuelva un único elemento div que contenga una cadena de texto.
+
+__Nota__:El texto se considera un elemento secundario del elemento div, por lo que no podrá utilizar una etiqueta de cierre automático.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-stateless-functional-component.html).
+
 <a name="Create_React_Component"></a> 
 ### Create a React Component
 
+La otra forma de definir un componente React es con la sintaxis de ``class`` ES6. En el siguiente ejemplo, ``Kitten`` extiende de ``React.Component``:
+
+```
+class Kitten extends React.Component {
+  constructor(props) {
+    super(props);
+  }
+
+  render() {
+    return (
+      <h1>Hi</h1>
+    );
+  }
+}
+```
+
+Esto crea una clase de Kitten que extiende de la clase React.Component. Por lo tanto, la clase Kitten ahora tiene acceso a muchas características útiles de React, como el estado local y los ciclos de vida (lifecycle hooks). No se preocupe si aún no está familizarizado con estos termios, se tratarán con mayor detalle en desafíos posteriores. Observe también que la clase Kitten tiene un constructor definido dentro que llama a super(). Utiliza super() para llamar al constructor de la clase padre, en este caso React.Component. El constructor es un método especial utilizado durante la inicialización de los objetos que se crean con la palabra clave ``class``. Se recomienda llamar al constructor de un componente con super y pasar accesorios (prop) ambos. Esto asegura que el componente se inicialice correctamente. Por ahora, sepa que es estándar incluir este código. Pronto verá otros usos para el contructor, así como accesorios.
+
+``MyComponent`` se define en el editor de código utilizando la sintaxis de clase. Termine de escribir el método ``render`` para que devuelva un elemento ``div`` que contenga un ``h1`` con el texto ``Hello React !``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-react-component.html)
+
 <a name="Composition"></a> 
 ### Create a Component with Composition
+
+Ahora veremos cómo podemos componer múltiples componente React juntos. Imagine que está creando una aplicación y ha creado tres componentes, Navbar,Dashboard y Footer.
+
+Para componer estos componentes juntos, puede crear un componente principal (App) de la aplicación que represente cada uno de estos tres componentes como elementos secundarios. Para representar un componente como elemento secundario en un componente React, debe incluir el nombre del componente escrito como una etiqueta HTML personalizada en el JSX. Por ejemplo, en el método de render podría escribir:
+
+```
+return (
+ <App>
+  <Navbar />
+  <Dashboard />
+  <Footer />
+ </App>
+)
+```
+Cuando React encuentra una etiqueta HTML personalizada que hace referencia a otro componente (un nombre de componente envuelto en ``</>`` como en este ejemplo), representa el marcado para ese componente en la ubicación de la etiqueta. Esto debería ilustrar la relación padre/hijo entre el componente de App y la Navbar, Dashboard y Footer.
+
+En el editor de código, hay un componente funcional simple llamado ``ChildComponent `` y un componente de clase llamado ``ParentComponent``.Asegúrese de cerrar la etiqueta ChildComponent  con una barra diagonal.
+
+Nota:ChildComponent  se define con una función de flecha ES6 porque esta es una práctica muy común cuando se usa React. Sin embargo, sepa que esto es solo una función. Si no está familiarizado con la sintaxis de la función de flecha, consulte la sección de JavaScript.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-component-with-composition.html).
 
 <a name="Nested_Components"></a> 
 ### Use React to Render Nested Components
