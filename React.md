@@ -250,14 +250,43 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Nested_Components"></a> 
 ### Use React to Render Nested Components
 
+El último desafió mostró una forma simple de componer dos componentes, pero hay muchas formas de diferentes de componer componentes con React.
+
+La composición de componentes es una de las poderosas características de React. Cuando trabaja con React, es importante comenzara pensar en su interfaz de usuario en términos de componentes como el ejemplo de la aplicación en el último desafío. Descompone su interfaz de usuario en sus bloques de construcción básicos, y esas piezas se convierten en los componentes. Esto ayuda a separar el código responsable de la interfaz de usuario del código responsable de manejar la lógica de su aplicación.
+Puede simplificar enormemente el desarrollo y mantenimiento de de proyectos complejos.
+
+Hay dos componentes funcionales definidos en el editor de código, llamados ``TypesOfFruit `` y ``Fruits``. Tome el componente ``TypesOfFruit `` y componga o anide dentro del componente ``Fruits``. Luego tome el componente ``Fruits`` y anidelo dentro del componente ``TypesOfFood ``. El resultado debería ser un componente padre, que está anidado dentro de un componente padre, que esta anidado dentro de un componente padre propio.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/create-a-component-with-composition.html)
+
 <a name="Compose"></a> 
 ### Compose React Components
+
+A medida que los desafíos continúan utilizando composiciones más complejas con componentes React y JSX, hay un punto importante a tener en cuenta. Renderizar los componentes de la clase estilo ES6 dentro de otros componentes no es diferente a renderizar los componentes simples que utilizó en los últimos desafíos. Puede representar elementos JSX, componentes funcionales sin estado y componentes de clase ES6 dentro de otros componentes.
+
+En el editor de código, el componente de ``TypesOfFood `` ya está representando un componente llamado ``Vegetables``. Además, está el componente de ``Fruits `` del último desafío. 
+
+Anide dos componentes dentro de las ``Fruits ``: primero ``NonCitrus`` y luego ``Citrus``. Ambos componentes se proporcionan detrás de escena. A continuación, anide el componente de la clase ``Fruits `` en el componente ``TypesOfFood ``, debajo del encabezado h1 y encima de ``Vegetables``. El resultado debe ser una serie de componentes andados, que utilizan dos tipos de componentes diferentes.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/compose-react-components.html)
 
 <a name="Class_Component"></a> 
 ### Render a Class Component to the DOM
 
+Puede recordar haber utilizado la API ReactDOM en un desafío anterior para representar elementos JSX en el DOM. El proceso para renderizar los componentes de React se verá muy similar. Los últimos desafíos se centraron en los componentes y la composición, por lo que el renderizado se realizó detrás de escena. Sin embargo, ninguno de los códigos de React que escriba se procesará en el DOM sin realizar una llamada a la API de ReactDOM.
+ 
+Aquí hay una actualización sobre la sintaxís: ``ReactDOM.render(componentToRender, targetNode).`` . El primer argumento es el componente React que desea representar. El segundo argumento es el nodo DOM en el que desea representar ese componente.
+
+Los componentes de React se pasan a ``ReactDOM.render()`` de forma un poco diferente a los elementos JSX. Para los elementos JSX, pasa el nombre del elemento que desea representar. Sin embargo, para los componentes React, debe usar la misma sintaxis que si estuviera representando un componente anidado, por ejemplo ``ReactDOM.render(<ComponentToRender />, targetNode)``. Utiliza esta sintaxis tanto para componentes de clase ES6 como para componentes funcionales.
+
+Los componentes de ``Fruits`` y ``Vegetables`` están definidos para usted detrás de escena. Renderice ambos componentes como elementos secundarios del componente, ``TypesOfFood `` al DOM. Hay un div con ``id='challenge-node'`` disponible para su uso.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/render-a-class-component-to-the-dom.html)
+
 <a name="Write_Scratch"></a> 
 ### Write a React Component from Scratch
+
+
 
 <a name="Stateless_Functiona"></a> 
 ### Pass Props to a Stateless Functional Component
