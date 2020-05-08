@@ -286,7 +286,13 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Write_Scratch"></a> 
 ### Write a React Component from Scratch
 
+Ahora que ha aprendido los conceptos básicos de los componentes JSX y React, es hora de escribir un componente por su cuenta. Los componentes de React son los componentes básicos de las aplicaciones de React, por lo que es importante familiarizarse con su escritura. Recuerde, un componente React típico es una clase ES6 que extiende ``React.Component``. Tiene un método de representación que devuelve HTML (de JSX) o nulo. Esta es la forma básica de un componente React. Una vez que comprenda esto bien, estará preparado para comenzar a construir proyectos React más complejos.
 
+Defina una clase ``MyComponent `` que extienda de ``React.Component.`` Su método de renderizado debería  devolver un div que contiene una etiqueta h1 con el texto ``My First React Component!``. Use este texto exactamente, el case y la puntuación importan. Asegúrese de llamar también al constructor de su componente.
+
+Procese este componente en el DOM utilizando ``ReactDOM.render().``. Hay un div con ``id='challenge-node'`` disponible para su uso.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/write-a-react-component-from-scratch.html)
 
 <a name="Stateless_Functiona"></a> 
 ### Pass Props to a Stateless Functional Component
