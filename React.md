@@ -297,6 +297,25 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Stateless_Functiona"></a> 
 ### Pass Props to a Stateless Functional Component
 
+Los desafíos anteriores cubrieron mucho sobre las creación y composición de elementos JSX, componentes funcionales y componentes de clase estilo ES6 en React. Con esta base, es hora de ver otra característica muy común en React:__props__. En React, puede pasar props o propiedades a componentes secundarios. Supongamos que tiene un componente de aplicación que representa un componente secundarios llamado ```Welcome``, que es un componente funcional sin estado. Puede pasar le a ``Welcome`` una propiedad de ``user`` escribiendo:
+
+```
+ <App>
+  <Welcome user='Mark' />
+</App>
+```
+Utiliza atributos HTML personalizados creados por usted y respaldados por React para pasarlos al componente. En este caso, el user de la propiedad creada se pasa al componente Welcome. Dado que ``Welcome`` es un componente sin estado, tiene acceso a este valor de la siguiente manera:
+
+```
+const Welcome = (props) => <h1>Hello, {props.user}!</h1>
+```
+
+Es el estándar para llamar a este valor ``props``  cuando se trata de componentes funcionales sin estado, básicamente lo considera como un argumento para una función que devuelve JSX. 
+Puede acceder al valor del argumento en el cuerpo de la función. Con los componentes de clase, verá que esto es un poco diferente.
+
+Hay un componente ``Calendar`` y ``CurrentDate `` en el editor de código. Al representar ``CurrentDate `` desde el componente ``Calendar``, pase una propiedad de ``date`` asignada a la fecha actual desde el objeto ``Date`` de JavaScript. Luego acceda a este ``prop`` en el componente ``CurrentDate``, que muestra su valor dentro de las etiquetas p. Tenga en cuenta que para que los valores prop se evalúen como JavaScript, deben estar entre corchetes, por ejemplo, ``date={Date()}``.
+
+El código con la solución se encuentra aquí:[Download](https://github.com/Josej2r/Front_end_Libraries_Certification/blob/master/React_Codes/pass-props-to-a-stateless-functional-component.html)
 <a name="Pass_Array_Props"></a> 
 ### Pass an Array as Props
 
