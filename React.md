@@ -319,6 +319,24 @@ El código con la solución se encuentra aquí:[Download](https://github.com/Jos
 <a name="Pass_Array_Props"></a> 
 ### Pass an Array as Props
 
+El último desafío demostró cómo pasar información de un componente primara un componente secundario como accesorio o prop. Este desafío analiza cómo se pueden pasar matrices como accesorios. Para pasar una matriz a un elemento JSX, debe tratarse como JavaScript y envolverse entre llaves.
+
+```
+<ParentComponent>
+  <ChildComponent colors={["green", "blue", "red"]} />
+</ParentComponent>
+```
+
+El componente hijo tiene acceso a los colors de propiedad de la matriz. Los métodos de matriz como ``join()`` se pueden usar al acceder a la propiedad. ``const ChildComponent = (props) => <p>{props.colors.join(', ')}</p>``. Esto unirá todos los elementos de la matriz de ``colors`` en una cadena separada por comas y producirá: ``<p>green, blue, red</p>``. Más adelante, aprenderemos sobre otros métodos comunes para representar matrices de datos en React.
+
+Hay componentes ``List`` y ``ToDo`` en el editor de código. Al representar cada ``List`` desde el componente ``ToDo`` pase una propiedad de ``tasks`` asignada a una serie de tareas pendientes, por ejemplo, ``["walk dog", "workout"]``. Luego acceda a esta matriz de ``tasks`` en el componente ``List``, mostrando su valor dentro del elemento ``p``. Use ``join(", ")``, para mostrar los ``props.tasksarray`` en el elemento ``p`` separada por comas. La lista de hoy debe tener al menos 2 tareas y la de mañana debe tener al menos 3 tareas.
+
+El código con la solución se encuentra aquí:[Download]()
+
+
+
+
+
 <a name="Default_Props"></a> 
 ### Use Default Props
 
